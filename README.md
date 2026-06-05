@@ -1,0 +1,1 @@
+# svt-batch10-js-es6-node-assignment
